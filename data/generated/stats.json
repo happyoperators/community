@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:25:48.319Z",
+  "generatedAt": "2026-12-18T12:00:20.435Z",
   "repos": {
     "simonconway1979/claude-code-jobs": {
       "stars": 0,
@@ -25,9 +25,9 @@
     "alunsoldantarctica/mail-index": {
       "stars": 5,
       "forks": 0,
-      "pushedAt": "2026-11-28T13:37:23Z",
+      "pushedAt": "2026-12-18T00:25:01Z",
       "language": "TypeScript",
-      "openIssues": 17
+      "openIssues": 18
     }
   },
   "users": {
